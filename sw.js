@@ -1,5 +1,12 @@
-const CACHE_NAME = "calc-v1";
-const filesToCache = ["./", "./index.html", "./style.css", "./script.js", "./manifest.json", "./icon.png"];
+const CACHE_NAME = "calc-v2";
+const filesToCache = [
+  "./",
+  "./index.html",
+  "./calculator.css",
+  "./calculator.js",
+  "./manifest.json",
+  "./icon.png"
+];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
